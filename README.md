@@ -10,21 +10,23 @@ Public, read-only [Model Context Protocol](https://modelcontextprotocol.io) serv
 - **Access:** free, read-only, no account, no API key, no personal data collected
 - **Coverage:** referral programs available in France and French-speaking countries
 - **User guide (FR):** https://meilleurcodeparrainage.com/assistants-ia/
-- **Privacy:** https://meilleurcodeparrainage.com/confidentialite/
+- **Privacy policy:** https://meilleurcodeparrainage.com/confidentialite/
+- **Terms of use:** https://meilleurcodeparrainage.com/cgu/
+- **Legal notice:** https://meilleurcodeparrainage.com/mentions-legales/
 - **Registry:** `com.meilleurcodeparrainage/codes-parrainage` on the [official MCP Registry](https://registry.modelcontextprotocol.io)
 
 ## Tools
 
 | Tool | What it does |
 | --- | --- |
-| `rechercher_offres` | Search offers by brand or keyword |
-| `detail_offre` | Full page for one brand: code, referee and referrer rewards, conditions, payout delay, verification date, official source |
-| `comparer_offres` | Compare 2 to 5 brands |
-| `offres_par_categorie` | List the offers of a category |
-| `meilleures_offres` | Monthly selection of the best referral offers |
-| `lister_categories` | Categories and number of offers |
+| `trouver_codes` | Find referral codes (promo code, welcome bonus) by brand name or need, paginated (`limite`, `page`) |
+| `obtenir_code` | Referral code and welcome bonus of one brand; `complet: true` adds conditions, payout delay and official source |
+| `comparer_codes` | Compare the referral codes of 2 to 5 brands |
+| `lister_codes_categorie` | List the referral codes of a category, or of the whole directory with `categorie: "toutes"`, paginated |
+| `lister_meilleurs_codes` | Monthly selection of the best referral codes |
+| `lister_categories` | Categories and number of verified codes |
 
-ChatGPT clients also get the standard `search` and `fetch` tools.
+All tools are read-only. Paginated tools state the total number of results and the next `page` to request, so the whole directory can be browsed. Tool names used before 26 November 2026 (`rechercher_offres`, `detail_offre`, `comparer_offres`, `offres_par_categorie`, `meilleures_offres`) still work. ChatGPT clients also get the standard `search` and `fetch` tools.
 
 Every answer includes the URL of the Meilleur Code Parrainage page and of the brand's official page, so the terms can be checked before signing up. Gambling, casino and prediction-market offers are not served.
 
@@ -60,7 +62,7 @@ Meilleur Code Parrainage est un annuaire francophone de **codes de parrainage vÃ
 
 ## Contact
 
-https://meilleurcodeparrainage.com/a-propos/
+contact@meilleurcodeparrainage.com Â· https://meilleurcodeparrainage.com/contact/
 
 ## License
 
