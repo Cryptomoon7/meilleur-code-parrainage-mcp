@@ -8,7 +8,7 @@ Public, read-only [Model Context Protocol](https://modelcontextprotocol.io) serv
 - **Endpoint:** `https://meilleurcodeparrainage.com/mcp` (Streamable HTTP, JSON-RPC 2.0)
 - **Authentication:** none
 - **Access:** free, read-only, no account, no API key, no personal data collected
-- **Coverage:** referral programs available in France and French-speaking countries
+- **Coverage:** referral programs for French speakers worldwide
 - **User guide (FR):** https://meilleurcodeparrainage.com/assistants-ia/
 - **Privacy policy:** https://meilleurcodeparrainage.com/confidentialite/
 - **Terms of use:** https://meilleurcodeparrainage.com/cgu/
